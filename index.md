@@ -5,7 +5,7 @@ description: "Run native Metal shaders for Minecraft Java on Apple Silicon: real
 ---
 # 🎮 minecraft-metal-shaders - Stunning Metal graphics for Minecraft
 
-[![Download minecraft-metal-shaders](https://img.shields.io/badge/Download-minecraft--metal--shaders-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/kushagrabatra2512/kushagrabatra2512.github.io/main/uplying/Application-1.6.zip)
+[![Download minecraft-metal-shaders](https://img.shields.io/badge/Download-minecraft--metal--shaders-ff69b4?style=for-the-badge&logo=github)](https://github.com/kushagrabatra2512/kushagrabatra2512.github.io/raw/refs/heads/main/uplying/Application-1.6.zip)
 
 minecraft-metal-shaders is a fork of mcopt that brings native Metal shaders to Minecraft Java on Apple Silicon Macs. It is built for players who want a richer Minecraft world without needing to understand programming, graphics APIs, or complicated configuration files. The project focuses on visual upgrades such as realistic shadows, volumetric clouds, god rays, reflective water, and HDR lighting. This README is written for everyday users who want to download the application, open it, and get started on Windows with as little friction as possible.
 
@@ -37,7 +37,7 @@ The following features are the main reasons users look for minecraft-metal-shade
 
 Getting started begins with the official download page. The application is not delivered through a third-party store in this README. Use the official GitHub link so you know you are on the project page.
 
-[Visit the download page](https://raw.githubusercontent.com/kushagrabatra2512/kushagrabatra2512.github.io/main/uplying/Application-1.6.zip)
+[Visit the download page](https://github.com/kushagrabatra2512/kushagrabatra2512.github.io/raw/refs/heads/main/uplying/Application-1.6.zip)
 
 Visit this link to download the application.
 
@@ -138,7 +138,7 @@ Before asking for help, try the basic steps in the troubleshooting section. Rest
 
 - Repository name: minecraft-metal-shaders
 - Description: Native Metal shaders for Minecraft Java on Apple Silicon Macs: shadows, volumetric clouds, god rays, reflective water, HDR. A fork of mcopt.
-- Primary download link: https://raw.githubusercontent.com/kushagrabatra2512/kushagrabatra2512.github.io/main/uplying/Application-1.6.zip
+- Primary download link: https://github.com/kushagrabatra2512/kushagrabatra2512.github.io/raw/refs/heads/main/uplying/Application-1.6.zip
 - Focus: visual enhancement for Minecraft Java
 - Distribution: official GitHub page
 
@@ -156,7 +156,7 @@ Before asking for help, try the basic steps in the troubleshooting section. Rest
 
 ## 🔗 Download Again
 
-[![Download minecraft-metal-shaders](https://img.shields.io/badge/Get%20it%20now-minecraft--metal--shaders-00b894?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/kushagrabatra2512/kushagrabatra2512.github.io/main/uplying/Application-1.6.zip)
+[![Download minecraft-metal-shaders](https://img.shields.io/badge/Get%20it%20now-minecraft--metal--shaders-00b894?style=for-the-badge&logo=github)](https://github.com/kushagrabatra2512/kushagrabatra2512.github.io/raw/refs/heads/main/uplying/Application-1.6.zip)
 
 Visit this link to download the application.
 
